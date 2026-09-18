@@ -26,8 +26,9 @@ there, byteapps.com here.
 - The company legal name is exactly "ByteApps LLC" — it must match the
   Colorado SOS record, D&B (D-U-N-S 149902151), and the Apple/Google
   developer accounts. Contact email: contact@byteapps.com.
-- Products list Graffito first; open-source Prime tools link to the ByteApps
-  GitHub repos.
+- Products list Graffito first, then Pi Tunnel (Mac menu bar app, its own
+  Pages site at byteapps.com/pi-tunnel/); open-source Prime tools link to the
+  ByteApps GitHub repos.
 - The Graffito card carries the public beta links as store-style badge
   buttons (`assets/badges/testflight.svg` + `google-play.svg` — hand-drawn
   local SVGs, black-pill style, so the page stays dependency-free):
