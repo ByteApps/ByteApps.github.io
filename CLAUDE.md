@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-Company website for **ByteApps LLC** (Denver, Colorado), hosted on GitHub
+Company website for **ByteApps** (Denver, Colorado), hosted on GitHub
 Pages under the ByteApps org, served at **byteapps.com** as the repo's
 custom domain (CNAME file present; the app repos' Pages trees, e.g.
 graffito's companion, serve under byteapps.com/<repo>/ paths).
@@ -23,7 +23,11 @@ there, byteapps.com here.
 ## Conventions
 
 - Keep it one page, no dependencies, readable without JavaScript.
-- The company legal name is exactly "ByteApps LLC" — it must match the
+- The brand is "ByteApps", without "LLC": use it in titles, headings,
+  descriptions, link previews and contact lines, on every site and app.
+- The company legal name is exactly "ByteApps LLC". Use it only where the
+  legal entity is meant (the footer copyright line, licenses, legal pages,
+  signing identities, store developer accounts). There it must match the
   Colorado SOS record, D&B (D-U-N-S 149902151), and the Apple/Google
   developer accounts. Contact email: contact@byteapps.com.
 - Products list Graffito first, then Pi Tunnel (Mac menu bar app, its own
